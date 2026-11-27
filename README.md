@@ -1,6 +1,6 @@
 # mcp-doctor
 
-[简体中文](README.zh-CN.md) · [![CI matrix](https://img.shields.io/badge/CI-3%20OS%20%C3%97%202%20Node-blue)](.github/workflows/ci.yml) · ![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-339933) · [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[简体中文](README.zh-CN.md) · [![CI](https://github.com/QuasarForge-boy/mcp-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/QuasarForge-boy/mcp-doctor/actions/workflows/ci.yml) · ![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-339933) · [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **Find, check, and move MCP server configurations across coding agents.** One zero-dependency Node.js CLI discovers local config files, spots duplicate names and portability problems, verifies commands and URLs, optionally performs a real MCP handshake, and converts servers to another agent's format.
 

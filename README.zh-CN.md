@@ -1,6 +1,6 @@
 # mcp-doctor
 
-[English](README.md) · [![CI matrix](https://img.shields.io/badge/CI-3%20OS%20%C3%97%202%20Node-blue)](.github/workflows/ci.yml) · ![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-339933) · [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[English](README.md) · [![CI](https://github.com/QuasarForge-boy/mcp-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/QuasarForge-boy/mcp-doctor/actions/workflows/ci.yml) · ![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-339933) · [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **一条命令，查找、诊断并迁移各类编码助手的 MCP 服务配置。** 这个零依赖 Node.js CLI 会发现本地配置、提示重名和可移植性问题、检查命令与 URL，并可实际发起 MCP 握手，再把配置转换成另一种格式。
 

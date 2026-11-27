@@ -33,5 +33,13 @@
     "ai-agents",
     "developer-tools"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QuasarForge-boy/mcp-doctor.git"
+  },
+  "homepage": "https://github.com/QuasarForge-boy/mcp-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/QuasarForge-boy/mcp-doctor/issues"
+  }
 }
