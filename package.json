@@ -1,0 +1,37 @@
+{
+  "name": "mcp-doctor",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to scan, diagnose, live-probe, and convert MCP server configurations across Antigravity, Codex, Claude Code, Cursor, and Gemini CLI.",
+  "type": "module",
+  "bin": {
+    "mcp-doctor": "./bin/mcp-doctor.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "scan": "node ./bin/mcp-doctor.js scan",
+    "check": "node ./bin/mcp-doctor.js check"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "doctor",
+    "antigravity",
+    "codex",
+    "claude-code",
+    "cursor",
+    "ai-agents",
+    "developer-tools"
+  ],
+  "license": "MIT"
+}
